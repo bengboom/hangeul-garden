@@ -1,0 +1,2851 @@
+{
+  "letters": [
+    {
+      "id": "c0",
+      "k": "ㄱ",
+      "r": "g / k",
+      "name": "기역",
+      "note": "舌根轻触软腭。和 ㅋ、ㄲ 对照听。",
+      "group": "基础辅音",
+      "tts": "가",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c1",
+      "k": "ㄴ",
+      "r": "n",
+      "name": "니은",
+      "note": "舌尖抵住上齿龈，气流走鼻腔。",
+      "group": "基础辅音",
+      "tts": "나",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c2",
+      "k": "ㄷ",
+      "r": "d / t",
+      "name": "디귿",
+      "note": "舌尖抵住齿龈。不要直接当作汉语 d。",
+      "group": "基础辅音",
+      "tts": "다",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c3",
+      "k": "ㄹ",
+      "r": "r / l",
+      "name": "리을",
+      "note": "元音之间常是轻弹舌，收音时接近 l。",
+      "group": "基础辅音",
+      "tts": "라",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c4",
+      "k": "ㅁ",
+      "r": "m",
+      "name": "미음",
+      "note": "双唇闭合，气流走鼻腔。",
+      "group": "基础辅音",
+      "tts": "마",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c5",
+      "k": "ㅂ",
+      "r": "b / p",
+      "name": "비읍",
+      "note": "双唇闭合后放开，和 ㅍ、ㅃ 对照听。",
+      "group": "基础辅音",
+      "tts": "바",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c6",
+      "k": "ㅅ",
+      "r": "s",
+      "name": "시옷",
+      "note": "在 ㅣ 等元音前，听起来接近较软的 sh。",
+      "group": "基础辅音",
+      "tts": "사",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c7",
+      "k": "ㅇ",
+      "r": "∅ / ng",
+      "name": "이응",
+      "note": "在声母位置不发音，在收音位置读 ng。",
+      "group": "基础辅音",
+      "tts": "아",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c8",
+      "k": "ㅈ",
+      "r": "j",
+      "name": "지읒",
+      "note": "和 ㅊ、ㅉ 成组比较。",
+      "group": "基础辅音",
+      "tts": "자",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c9",
+      "k": "ㅊ",
+      "r": "ch",
+      "name": "치읓",
+      "note": "送气音，口前可以感到气流。",
+      "group": "基础辅音",
+      "tts": "차",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c10",
+      "k": "ㅋ",
+      "r": "k",
+      "name": "키읔",
+      "note": "送气音。比较 가 / 카 / 까。",
+      "group": "基础辅音",
+      "tts": "카",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c11",
+      "k": "ㅌ",
+      "r": "t",
+      "name": "티읕",
+      "note": "送气音。比较 다 / 타 / 따。",
+      "group": "基础辅音",
+      "tts": "타",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c12",
+      "k": "ㅍ",
+      "r": "p",
+      "name": "피읖",
+      "note": "送气音。比较 바 / 파 / 빠。",
+      "group": "基础辅音",
+      "tts": "파",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c13",
+      "k": "ㅎ",
+      "r": "h",
+      "name": "히읗",
+      "note": "轻轻呼气；进入词语后常受邻音影响。",
+      "group": "基础辅音",
+      "tts": "하",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c14",
+      "k": "ㄲ",
+      "r": "kk",
+      "name": "쌍기역",
+      "note": "紧音：起音更紧，送气较弱。",
+      "group": "紧音",
+      "tts": "까",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c15",
+      "k": "ㄸ",
+      "r": "tt",
+      "name": "쌍디귿",
+      "note": "紧音；不是把同一个音读两遍。",
+      "group": "紧音",
+      "tts": "따",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c16",
+      "k": "ㅃ",
+      "r": "pp",
+      "name": "쌍비읍",
+      "note": "紧音：双唇释放时更紧。",
+      "group": "紧音",
+      "tts": "빠",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c17",
+      "k": "ㅆ",
+      "r": "ss",
+      "name": "쌍시옷",
+      "note": "紧音，和 ㅅ 对照听。",
+      "group": "紧音",
+      "tts": "싸",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "c18",
+      "k": "ㅉ",
+      "r": "jj",
+      "name": "쌍지읒",
+      "note": "紧音，和 ㅈ、ㅊ 对照听。",
+      "group": "紧音",
+      "tts": "짜",
+      "soundLabel": "加 ㅏ 听音"
+    },
+    {
+      "id": "v0",
+      "k": "ㅏ",
+      "r": "a",
+      "name": "아",
+      "note": "张口，舌位较低。",
+      "group": "基础元音",
+      "tts": "아",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v1",
+      "k": "ㅑ",
+      "r": "ya",
+      "name": "야",
+      "note": "在 a 前带一个短促的 y。",
+      "group": "基础元音",
+      "tts": "야",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v2",
+      "k": "ㅓ",
+      "r": "eo",
+      "name": "어",
+      "note": "单个元音，不是 e 加 o；嘴唇不明显收圆。",
+      "group": "基础元音",
+      "tts": "어",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v3",
+      "k": "ㅕ",
+      "r": "yeo",
+      "name": "여",
+      "note": "在 eo 前带短促的 y。",
+      "group": "基础元音",
+      "tts": "여",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v4",
+      "k": "ㅗ",
+      "r": "o",
+      "name": "오",
+      "note": "圆唇，注意与 ㅓ 对照。",
+      "group": "基础元音",
+      "tts": "오",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v5",
+      "k": "ㅛ",
+      "r": "yo",
+      "name": "요",
+      "note": "在 o 前带短促的 y。",
+      "group": "基础元音",
+      "tts": "요",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v6",
+      "k": "ㅜ",
+      "r": "u",
+      "name": "우",
+      "note": "圆唇向前，和 ㅡ 对照。",
+      "group": "基础元音",
+      "tts": "우",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v7",
+      "k": "ㅠ",
+      "r": "yu",
+      "name": "유",
+      "note": "在 u 前带短促的 y。",
+      "group": "基础元音",
+      "tts": "유",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v8",
+      "k": "ㅡ",
+      "r": "eu",
+      "name": "으",
+      "note": "单个元音；嘴唇不收圆，不要读成英语 you。",
+      "group": "基础元音",
+      "tts": "으",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v9",
+      "k": "ㅣ",
+      "r": "i",
+      "name": "이",
+      "note": "嘴角稍向两侧，舌位较高。",
+      "group": "基础元音",
+      "tts": "이",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v10",
+      "k": "ㅐ",
+      "r": "ae",
+      "name": "애",
+      "note": "与 ㅔ 在许多现代说话人的语音中很接近。",
+      "group": "扩展元音",
+      "tts": "애",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v11",
+      "k": "ㅒ",
+      "r": "yae",
+      "name": "얘",
+      "note": "带 y 的 ㅐ。",
+      "group": "扩展元音",
+      "tts": "얘",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v12",
+      "k": "ㅔ",
+      "r": "e",
+      "name": "에",
+      "note": "和 ㅐ 的拼写仍要分别记。",
+      "group": "扩展元音",
+      "tts": "에",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v13",
+      "k": "ㅖ",
+      "r": "ye",
+      "name": "예",
+      "note": "带 y 的 ㅔ。",
+      "group": "扩展元音",
+      "tts": "예",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v14",
+      "k": "ㅘ",
+      "r": "wa",
+      "name": "와",
+      "note": "ㅗ ＋ ㅏ。",
+      "group": "扩展元音",
+      "tts": "와",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v15",
+      "k": "ㅙ",
+      "r": "wae",
+      "name": "왜",
+      "note": "ㅗ ＋ ㅐ。",
+      "group": "扩展元音",
+      "tts": "왜",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v16",
+      "k": "ㅚ",
+      "r": "oe",
+      "name": "외",
+      "note": "现代常听起来接近 we；罗马字仍写 oe。",
+      "group": "扩展元音",
+      "tts": "외",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v17",
+      "k": "ㅝ",
+      "r": "wo",
+      "name": "워",
+      "note": "ㅜ ＋ ㅓ。",
+      "group": "扩展元音",
+      "tts": "워",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v18",
+      "k": "ㅞ",
+      "r": "we",
+      "name": "웨",
+      "note": "ㅜ ＋ ㅔ。",
+      "group": "扩展元音",
+      "tts": "웨",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v19",
+      "k": "ㅟ",
+      "r": "wi",
+      "name": "위",
+      "note": "ㅜ ＋ ㅣ。",
+      "group": "扩展元音",
+      "tts": "위",
+      "soundLabel": "加 ㅇ 听音"
+    },
+    {
+      "id": "v20",
+      "k": "ㅢ",
+      "r": "ui",
+      "name": "의",
+      "note": "ㅡ ＋ ㅣ；实际读音随词中位置、用法而变。",
+      "group": "扩展元音",
+      "tts": "의",
+      "soundLabel": "加 ㅇ 听音"
+    }
+  ],
+  "words": [
+    {
+      "id": "w0",
+      "k": "안녕하세요",
+      "r": "annyeonghaseyo",
+      "zh": "你好",
+      "cat": "日常",
+      "ex": "안녕하세요. 만나서 반가워요.",
+      "exzh": "你好，很高兴见到你。",
+      "tts": "안녕하세요",
+      "origin": {
+        "kind": "mixed",
+        "original": "安寧 + 하세요",
+        "why": "안녕 是“安宁”的汉字音，하세요 是 하다 的敬语礼貌形式。整句是问候。",
+        "association": "把“愿你安宁”当作理解入口；实际使用直接对应“你好”，不逐字翻译。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w1",
+      "k": "감사합니다",
+      "r": "gamsahamnida",
+      "zh": "谢谢",
+      "cat": "日常",
+      "ex": "정말 감사합니다.",
+      "exzh": "真的非常感谢。",
+      "tts": "감사합니다",
+      "origin": {
+        "kind": "mixed",
+        "original": "感謝 + 합니다",
+        "why": "감사 对应“感谢”；합니다 是 하다 的正式礼貌形式。",
+        "association": "감사：感谢；감동：感动。两个词都能从“感 감”串起来。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "감동",
+          "label": "同一个“感”"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "k": "네",
+      "r": "ne",
+      "zh": "是 / 好的",
+      "cat": "日常",
+      "ex": "네, 좋아요.",
+      "exzh": "好的，可以。",
+      "tts": "네",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "这是表示肯定、应答的韩语固有词，没有对应的汉字构词。",
+        "association": "和 아니요（不）成对记；听到它不必寻找中文谐音。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%84%A4&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w3",
+      "k": "아니요",
+      "r": "aniyo",
+      "zh": "不是 / 不用",
+      "cat": "日常",
+      "ex": "아니요, 괜찮아요.",
+      "exzh": "不用了，没关系。",
+      "tts": "아니요",
+      "origin": {
+        "kind": "native",
+        "original": "아니 + 요",
+        "why": "否定应答 아니 加礼貌表达 요，不是汉字“阿尼”。",
+        "association": "네 / 아니요：是 / 不是。这是功能配对的记忆法。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%95%84%EB%8B%88%EC%9A%94&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w4",
+      "k": "물",
+      "r": "mul",
+      "zh": "水",
+      "cat": "日常",
+      "ex": "물 주세요.",
+      "exzh": "请给我水。",
+      "tts": "물",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "韩语里“水”的固有词，不是汉字“水”的韩语读音。",
+        "association": "汉字“水”在词中常读 수，如 수영（水泳，游泳）。同一意思可有不同词汇层。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%AC%BC&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w5",
+      "k": "커피",
+      "r": "keopi",
+      "zh": "咖啡",
+      "cat": "日常",
+      "ex": "커피 한 잔 주세요.",
+      "exzh": "请给我一杯咖啡。",
+      "tts": "커피",
+      "origin": {
+        "kind": "loan",
+        "original": "English · coffee",
+        "why": "英语 coffee 按韩语音节写成 커피。外来语会适应韩语的声音系统。",
+        "association": "联想 coffee → 커피；不要把每一个英文拼写字母机械替换成韩文字母。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%BB%A4%ED%94%BC&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w6",
+      "k": "오늘",
+      "r": "oneul",
+      "zh": "今天",
+      "cat": "日常",
+      "ex": "오늘 시간이 있어요.",
+      "exzh": "今天有时间。",
+      "tts": "오늘",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "“今天”是韩语固有词；意思能译成“今日”，不等于词源就是“今日”。",
+        "association": "오늘 / 내일：今天 / 明天。意思相邻，词汇来源却不同。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%98%A4%EB%8A%98&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "내일",
+          "label": "相邻时间，来源不同"
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "k": "내일",
+      "r": "naeil",
+      "zh": "明天",
+      "cat": "日常",
+      "ex": "내일 만나요.",
+      "exzh": "明天见。",
+      "tts": "내일",
+      "origin": {
+        "kind": "hanja",
+        "original": "來日",
+        "why": "내 对应“來”，일 对应“日”；韩语中这个词很日常，意思是明天。",
+        "association": "中文“来日方长”的“来日”在这里就是下一天。來在这个词中读 내，与词首音变的历史有关。",
+        "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=30193",
+        "sourceLabel": "国立国语院 · 词条"
+      },
+      "connections": []
+    },
+    {
+      "id": "w8",
+      "k": "친구",
+      "r": "chingu",
+      "zh": "朋友",
+      "cat": "日常",
+      "ex": "친구와 같이 가요.",
+      "exzh": "和朋友一起去。",
+      "tts": "친구",
+      "origin": {
+        "kind": "hanja",
+        "original": "親舊",
+        "why": "친＝親，구＝舊；现代韩语中是朋友，不只指相识很久的老朋友。",
+        "association": "中文较书面的“亲旧”在韩语里成了日常“朋友”；친밀（親密）也有 친。",
+        "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=29742",
+        "sourceLabel": "国立国语院 · 词条"
+      },
+      "connections": [
+        {
+          "k": "우정",
+          "label": "朋友与友情：意义相关"
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "k": "이름",
+      "r": "ireum",
+      "zh": "名字",
+      "cat": "日常",
+      "ex": "이름이 뭐예요?",
+      "exzh": "你叫什么名字？",
+      "tts": "이름",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "“名字”用的是韩语固有词，不按中文“姓名”发音。",
+        "association": "이름이 뭐예요?：叫什么名字？先把它连成能使用的一句。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%9D%B4%EB%A6%84&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w10",
+      "k": "한글",
+      "r": "hangeul",
+      "zh": "韩文",
+      "cat": "语言",
+      "ex": "한글을 배워요.",
+      "exzh": "我在学韩文。",
+      "tts": "한글",
+      "origin": {
+        "kind": "native",
+        "original": "한 + 글",
+        "why": "韩文字母体系的名称；글 是文字、书写。这里按固有构词学习，不逐字硬配汉字。",
+        "association": "한글 是文字，한국어 是语言。会认字母和会说韩语是两个层次。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%95%9C%EA%B8%80&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w11",
+      "k": "한국어",
+      "r": "hangugeo",
+      "zh": "韩语",
+      "cat": "语言",
+      "ex": "한국어를 공부해요.",
+      "exzh": "我在学韩语。",
+      "tts": "한국어",
+      "origin": {
+        "kind": "hanja",
+        "original": "韓國語",
+        "why": "한＝韓，국＝國，어＝語。对应“韩国语”，比中文日常说的“韩语”多一个国。",
+        "association": "和 중국어（中國語）共享 어；会一个“语”，就能认出一组语言名。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%95%9C%EA%B5%AD%EC%96%B4&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "중국어",
+          "label": "同一个“語”"
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "k": "중국어",
+      "r": "junggugeo",
+      "zh": "中文",
+      "cat": "语言",
+      "ex": "중국어를 할 수 있어요.",
+      "exzh": "我会说中文。",
+      "tts": "중국어",
+      "origin": {
+        "kind": "hanja",
+        "original": "中國語",
+        "why": "중＝中，국＝國，어＝語。整词的实际声音受相邻音节影响。",
+        "association": "중국어 / 한국어：中文 / 韩语。用共同的 국、어 找结构。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A4%91%EA%B5%AD%EC%96%B4&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w13",
+      "k": "발음",
+      "r": "bareum",
+      "zh": "发音",
+      "cat": "语言",
+      "ex": "발음이 어려워요.",
+      "exzh": "发音很难。",
+      "tts": "발음",
+      "origin": {
+        "kind": "hanja",
+        "original": "發音",
+        "why": "발＝發，음＝音。拼写 발음，连起来常听成 [바름]。",
+        "association": "先看到“发音”两个汉字，再听连音；词源对应不保证整词逐字读。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%B0%9C%EC%9D%8C&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w14",
+      "k": "자막",
+      "r": "jamak",
+      "zh": "字幕",
+      "cat": "语言",
+      "ex": "자막이 있어요?",
+      "exzh": "有字幕吗？",
+      "tts": "자막",
+      "origin": {
+        "kind": "hanja",
+        "original": "字幕",
+        "why": "자＝字，막＝幕。意思和中文的字幕很接近。",
+        "association": "“字”还见于 문자（文字）；막 也出现在 개막（開幕）。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%9E%90%EB%A7%89&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w15",
+      "k": "뜻",
+      "r": "tteut",
+      "zh": "意思",
+      "cat": "语言",
+      "ex": "무슨 뜻이에요?",
+      "exzh": "是什么意思？",
+      "tts": "뜻",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "这是“意思、意图”的固有词，不是汉字“意”的韩语读音。",
+        "association": "뜻 和 의미（意味，意思）可表达相近概念；先记 무슨 뜻이에요?。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%9C%BB&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w16",
+      "k": "뮤지컬",
+      "r": "myujikeol",
+      "zh": "音乐剧",
+      "cat": "音乐剧",
+      "ex": "뮤지컬을 좋아해요.",
+      "exzh": "我喜欢音乐剧。",
+      "tts": "뮤지컬",
+      "origin": {
+        "kind": "loan",
+        "original": "English · musical",
+        "why": "来自英语 musical，在韩语里通常作名词指音乐剧。",
+        "association": "英语 musical 还可作“音乐的”形容词；借入韩语后常用范围更具体。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%AE%A4%EC%A7%80%EC%BB%AC&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w17",
+      "k": "배우",
+      "r": "baeu",
+      "zh": "演员",
+      "cat": "音乐剧",
+      "ex": "좋아하는 배우예요.",
+      "exzh": "这是我喜欢的演员。",
+      "tts": "배우",
+      "origin": {
+        "kind": "hanja",
+        "original": "俳優",
+        "why": "배＝俳，우＝優，是演员。不是把中文“演员”两个字直接读成韩语。",
+        "association": "你学日语时可能遇到 俳優（はいゆう）：两种语言共享这组汉字，各自有读音。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%B0%B0%EC%9A%B0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w18",
+      "k": "공연",
+      "r": "gongyeon",
+      "zh": "演出",
+      "cat": "音乐剧",
+      "ex": "오늘 공연이 있어요.",
+      "exzh": "今天有演出。",
+      "tts": "공연",
+      "origin": {
+        "kind": "hanja",
+        "original": "公演",
+        "why": "공＝公，연＝演，指演出。汉字形式比中文口语“演出”更接近“公演”。",
+        "association": "공연 是演出，연기（演技）是表演、演技；演 연 把两者连起来。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B3%B5%EC%97%B0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w19",
+      "k": "무대",
+      "r": "mudae",
+      "zh": "舞台",
+      "cat": "音乐剧",
+      "ex": "무대가 멋있어요.",
+      "exzh": "舞台很棒。",
+      "tts": "무대",
+      "origin": {
+        "kind": "hanja",
+        "original": "舞臺",
+        "why": "무＝舞，대＝臺，和中文“舞台”对应。",
+        "association": "무용（舞踊，舞蹈）也有 무；在歌舞场景里反复遇见它。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%AC%B4%EB%8C%80&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w20",
+      "k": "노래",
+      "r": "norae",
+      "zh": "歌",
+      "cat": "音乐剧",
+      "ex": "이 노래가 좋아요.",
+      "exzh": "我喜欢这首歌。",
+      "tts": "노래",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "“歌”用的是固有词，不是把汉字“歌”照读。",
+        "association": "노래하다：唱歌。加 하다 后可成为动词；这是一种构词联想。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%85%B8%EB%9E%98&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w21",
+      "k": "표",
+      "r": "pyo",
+      "zh": "票",
+      "cat": "音乐剧",
+      "ex": "표가 있어요?",
+      "exzh": "还有票吗？",
+      "tts": "표",
+      "origin": {
+        "kind": "hanja",
+        "original": "票",
+        "why": "这里的 표 对应汉字“票”，用于门票、车票等。",
+        "association": "표 同音词还可对应 表、標，不能只凭同一个韩文字就认定是同一个汉字。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%91%9C&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w22",
+      "k": "좌석",
+      "r": "jwaseok",
+      "zh": "座位",
+      "cat": "音乐剧",
+      "ex": "제 좌석은 어디예요?",
+      "exzh": "我的座位在哪里？",
+      "tts": "좌석",
+      "origin": {
+        "kind": "hanja",
+        "original": "座席",
+        "why": "좌＝座，석＝席，指座位。",
+        "association": "中文“座席”稍正式，韩语 좌석 很常用；“座位”里的“席”就在词里。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A2%8C%EC%84%9D&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w23",
+      "k": "관객",
+      "r": "gwangaek",
+      "zh": "观众",
+      "cat": "音乐剧",
+      "ex": "관객이 많아요.",
+      "exzh": "观众很多。",
+      "tts": "관객",
+      "origin": {
+        "kind": "hanja",
+        "original": "觀客",
+        "why": "관＝觀，객＝客，字面可理解为来看的人，日常就是观众。",
+        "association": "관객 是观众，관람（觀覽）是观看；共用“观 관”。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B4%80%EA%B0%9D&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w24",
+      "k": "감동",
+      "r": "gamdong",
+      "zh": "感动",
+      "cat": "音乐剧",
+      "ex": "정말 감동적이에요.",
+      "exzh": "真的很感人。",
+      "tts": "감동",
+      "origin": {
+        "kind": "hanja",
+        "original": "感動",
+        "why": "감＝感，동＝動。它听起来像“感动”，因为两者确实对应同一组汉字。",
+        "association": "감사（感謝）与 감동（感動）共享 감；감동적＝感動的，意为感人的。",
+        "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70709",
+        "sourceLabel": "国立国语院 · 词条"
+      },
+      "connections": [
+        {
+          "k": "감사합니다",
+          "label": "同一个“感”"
+        }
+      ]
+    },
+    {
+      "id": "w25",
+      "k": "조승우",
+      "r": "Jo Seung-u",
+      "zh": "曹承佑",
+      "cat": "音乐剧",
+      "ex": "조승우 배우를 좋아해요.",
+      "exzh": "我喜欢曹承佑演员。",
+      "tts": "조승우",
+      "origin": {
+        "kind": "name",
+        "original": "曹承佑 · 人名",
+        "why": "这是人名的韩语读法。姓名里的汉字需要查本人资料，不能从同音韩文倒推。",
+        "association": "把 조 / 승 / 우 当三个音节拆开；这是一条认字路线，不是普通词的词义解释。"
+      },
+      "connections": []
+    },
+    {
+      "id": "w26",
+      "k": "헤드윅",
+      "r": "Hedeuwik",
+      "zh": "海德薇",
+      "cat": "音乐剧",
+      "ex": "헤드윅을 보고 싶어요.",
+      "exzh": "我想看《海德薇》。",
+      "tts": "헤드윅",
+      "origin": {
+        "kind": "name",
+        "original": "Hedwig · 专名音译",
+        "why": "作品与人物名 Hedwig 的韩语音译。中文“海德薇”和韩文都在转写同一个外文名。",
+        "association": "헤드윅 可按 헤 / 드 / 윅 认三个方块；헤드 在这里不表示英语 head（头）。",
+        "source": "https://www.shownote.com/Ticket/Performance/Details?performanceId=51",
+        "sourceLabel": "Shownote · 作品名"
+      },
+      "connections": [
+        {
+          "k": "뮤지컬",
+          "label": "专名音译与普通借词"
+        }
+      ]
+    },
+    {
+      "id": "w27",
+      "k": "입구",
+      "r": "ipgu",
+      "zh": "入口",
+      "cat": "出行",
+      "ex": "입구가 어디예요?",
+      "exzh": "入口在哪里？",
+      "tts": "입구",
+      "origin": {
+        "kind": "hanja",
+        "original": "入口",
+        "why": "입＝入，구＝口，和中文“入口”相同。",
+        "association": "입구 / 출구：入口 / 出口。保留“口 구”，只换前一个部件。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%9E%85%EA%B5%AC&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "출구",
+          "label": "同一个“口”"
+        },
+        {
+          "k": "입시",
+          "label": "同一个“入”"
+        }
+      ]
+    },
+    {
+      "id": "w28",
+      "k": "출구",
+      "r": "chulgu",
+      "zh": "出口",
+      "cat": "出行",
+      "ex": "출구는 저쪽이에요.",
+      "exzh": "出口在那边。",
+      "tts": "출구",
+      "origin": {
+        "kind": "hanja",
+        "original": "出口",
+        "why": "출＝出，구＝口，与中文同形同义。",
+        "association": "출 出，也见于 외출（外出）；구 在这里是“口”，不是“九”。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%B6%9C%EA%B5%AC&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w29",
+      "k": "지하철",
+      "r": "jihacheol",
+      "zh": "地铁",
+      "cat": "出行",
+      "ex": "지하철로 가요.",
+      "exzh": "坐地铁去。",
+      "tts": "지하철",
+      "origin": {
+        "kind": "hanja",
+        "original": "地下鐵",
+        "why": "지＝地，하＝下，철＝鐵。中文多说“地铁”，韩语保留三个字。",
+        "association": "字面“地下的铁”，所指是地下铁道；日本的 地下鉄 也能帮你联想。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A7%80%ED%95%98%EC%B2%A0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w30",
+      "k": "역",
+      "r": "yeok",
+      "zh": "车站",
+      "cat": "出行",
+      "ex": "역이 가까워요.",
+      "exzh": "车站很近。",
+      "tts": "역",
+      "origin": {
+        "kind": "hanja",
+        "original": "驛",
+        "why": "对应汉字“驿”，用于火车、地铁等车站。",
+        "association": "中文“驿站”的“驿”在韩语里还是日常车站用词；지하철역＝地铁站。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%97%AD&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w31",
+      "k": "화장실",
+      "r": "hwajangsil",
+      "zh": "洗手间",
+      "cat": "出行",
+      "ex": "화장실이 어디예요?",
+      "exzh": "洗手间在哪里？",
+      "tts": "화장실",
+      "origin": {
+        "kind": "hanja",
+        "original": "化粧室",
+        "why": "화장＝化粧，실＝室。现代使用通常指洗手间、厕所，不能只按字面找化妆间。",
+        "association": "这是词义变化的好例子：看懂汉字能帮记忆，最终仍要记韩语里的实际用法。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%99%94%EC%9E%A5%EC%8B%A4&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w32",
+      "k": "여기",
+      "r": "yeogi",
+      "zh": "这里",
+      "cat": "出行",
+      "ex": "여기 앉아도 돼요?",
+      "exzh": "可以坐这里吗？",
+      "tts": "여기",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "表示这里的固有词，不对应“这里”两个字的汉字音。",
+        "association": "여기 / 저기：这里 / 那里，配合手指的位置记忆。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%97%AC%EA%B8%B0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w33",
+      "k": "저기",
+      "r": "jeogi",
+      "zh": "那里",
+      "cat": "出行",
+      "ex": "저기 보세요.",
+      "exzh": "请看那里。",
+      "tts": "저기",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "表示远处那里的固有词；也可作犹豫着招呼别人的起话语。",
+        "association": "和 여기 放在一起，用距离建立联想，不用硬编中文词源。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A0%80%EA%B8%B0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w34",
+      "k": "얼마",
+      "r": "eolma",
+      "zh": "多少 / 多少钱",
+      "cat": "出行",
+      "ex": "얼마예요?",
+      "exzh": "多少钱？",
+      "tts": "얼마",
+      "origin": {
+        "kind": "native",
+        "original": "固有词",
+        "why": "表示数量、程度等的“多少”；问价时是“多少钱”。",
+        "association": "얼마예요? 可先当作问价整句，之后再学 시간이 얼마나 걸려요?。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%96%BC%EB%A7%88&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w35",
+      "k": "시간",
+      "r": "sigan",
+      "zh": "时间",
+      "cat": "出行",
+      "ex": "시간이 얼마나 걸려요?",
+      "exzh": "需要多长时间？",
+      "tts": "시간",
+      "origin": {
+        "kind": "hanja",
+        "original": "時間",
+        "why": "시＝時，간＝間，汉字就是“时间”。",
+        "association": "시 也用于 몇 시（几点）；시간 常用于时长、时间，两种用法要结合句子。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%8B%9C%EA%B0%84&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w36",
+      "k": "사상검증구역: 더 커뮤니티",
+      "r": "sasang geomjeung guyeok: deo keomyuniti",
+      "zh": "思想验证区域：The Community",
+      "cat": "作品名",
+      "ex": "이 프로그램을 좋아해요.",
+      "exzh": "我喜欢这个节目。",
+      "tts": "사상검증구역: 더 커뮤니티",
+      "themes": [
+        "community"
+      ],
+      "note": "사상：思想；검증：验证；구역：区域。这是一档社会实验生存综艺。",
+      "origin": {
+        "kind": "mixed",
+        "original": "思想 + 檢證 + 區域 / The Community",
+        "why": "前半段是汉字词：사상 思想、검증 檢證、구역 區域；后半段是英语题名的音译。",
+        "association": "中文译名“思想验证区域”保留意思，但 검증 的字形是“檢證”，并不是“驗證”。一个标题就有两种词汇路线。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%82%AC%EC%83%81%EA%B2%80%EC%A6%9D%EA%B5%AC%EC%97%AD%3A%20%EB%8D%94%20%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w37",
+      "k": "선의의 경쟁",
+      "r": "seonuiui gyeongjaeng",
+      "zh": "善意的竞争",
+      "cat": "作品名",
+      "ex": "이 드라마를 좋아해요.",
+      "exzh": "我喜欢这部剧。",
+      "tts": "선의의 경쟁",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "선의：善意；의：的；경쟁：竞争。标题里的 의 是属格助词，常可读作 에。",
+      "origin": {
+        "kind": "mixed",
+        "original": "善意 + 의 + 競爭",
+        "why": "선의＝善意，第二个 의 是韩语属格助词“的”，경쟁＝競爭。",
+        "association": "两个连续的 의 身份不同：第一个属于汉字“意”，第二个相当于“的”。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%84%A0%EC%9D%98%EC%9D%98%20%EA%B2%BD%EC%9F%81&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "선의",
+          "label": "标题里的“善意”"
+        },
+        {
+          "k": "경쟁",
+          "label": "标题里的“競爭”"
+        },
+        {
+          "k": "합의",
+          "label": "同一个“意”"
+        }
+      ]
+    },
+    {
+      "id": "w38",
+      "k": "성별",
+      "r": "seongbyeol",
+      "zh": "性别",
+      "cat": "性别与认同",
+      "ex": "성별로 판단하지 마세요.",
+      "exzh": "请不要根据性别作判断。",
+      "tts": "성별",
+      "themes": [
+        "community"
+      ],
+      "note": "常见于分类、登记与日常讨论；具体含义随语境变化，不总能直接等同于生理性别。",
+      "origin": {
+        "kind": "hanja",
+        "original": "性別",
+        "why": "성＝性，별＝別。和中文“性别”相似有真实的汉字背景。",
+        "association": "성별 / 차별 共享“别 별”；성별 中的 性 又连接 성적 지향、무성애。",
+        "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=63656",
+        "sourceLabel": "国立国语院 · 词条"
+      },
+      "connections": [
+        {
+          "k": "차별",
+          "label": "同一个“別”"
+        },
+        {
+          "k": "성적 지향",
+          "label": "同一个“性”"
+        },
+        {
+          "k": "젠더",
+          "label": "相关概念，英语来源"
+        }
+      ]
+    },
+    {
+      "id": "w39",
+      "k": "젠더",
+      "r": "jendeo",
+      "zh": "社会性别 / gender",
+      "cat": "性别与认同",
+      "ex": "젠더에 대해 이야기해요.",
+      "exzh": "我们来谈谈社会性别。",
+      "tts": "젠더",
+      "themes": [
+        "community"
+      ],
+      "note": "借自英语 gender，常用于社会角色、规范及相关议题。与 성별 在实际用法中有交叠。",
+      "origin": {
+        "kind": "loan",
+        "original": "English · gender",
+        "why": "英语 gender 的借词，按韩语音节读写为 젠더。",
+        "association": "与 성별 的意思有交叠，侧重点依语境变化；这不是两个读音可以处处互换的同义词。",
+        "source": "https://kli.korean.go.kr/term/trgtWord/indexTrgtWord.do?trgtWordNo=2451583",
+        "sourceLabel": "国立国语院 · gender 用语"
+      },
+      "connections": [
+        {
+          "k": "성별",
+          "label": "相关概念，汉字来源"
+        },
+        {
+          "k": "트랜스젠더",
+          "label": "共享 gender 词形"
+        }
+      ]
+    },
+    {
+      "id": "w40",
+      "k": "성 정체성",
+      "r": "seong jeongcheseong",
+      "zh": "性别认同",
+      "cat": "性别与认同",
+      "ex": "성 정체성을 존중해요.",
+      "exzh": "尊重性别认同。",
+      "tts": "성 정체성",
+      "themes": [
+        "community"
+      ],
+      "note": "指一个人对自身性别的认识；与性倾向是不同概念。",
+      "origin": {
+        "kind": "hanja",
+        "original": "性 + 正體性",
+        "why": "前面的 성 是“性”，정체성 对应“正體性”，现代常译认同、身份。",
+        "association": "两个 성 都对应 性，但位置和功能不同：性别之性 / 抽象性质的后缀“性”。不要把“正体性”逐字当中文释义。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%84%B1%20%EC%A0%95%EC%B2%B4%EC%84%B1&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w41",
+      "k": "논바이너리",
+      "r": "nonbaineori",
+      "zh": "非二元性别 / non-binary",
+      "cat": "性别与认同",
+      "ex": "저는 논바이너리예요.",
+      "exzh": "我是非二元性别者。",
+      "tts": "논바이너리",
+      "themes": [
+        "community"
+      ],
+      "note": "一种自我认同表达，不根据外表替别人确定身份。",
+      "origin": {
+        "kind": "loan",
+        "original": "English · non-binary",
+        "why": "借自 non-binary：non- 是否定成分，binary 指二元的。",
+        "association": "논 对应 non，바이너리 对应 binary；懂计算机里的 binary 也能帮助记住词形。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%85%BC%EB%B0%94%EC%9D%B4%EB%84%88%EB%A6%AC&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w42",
+      "k": "트랜스젠더",
+      "r": "teuraenseujendeo",
+      "zh": "跨性别 / transgender",
+      "cat": "性别与认同",
+      "ex": "트랜스젠더의 권리도 중요해요.",
+      "exzh": "跨性别者的权利也很重要。",
+      "tts": "트랜스젠더",
+      "themes": [
+        "community"
+      ],
+      "note": "非二元与跨性别概念可以交叠，个体是否采用该称呼由本人决定。",
+      "origin": {
+        "kind": "loan",
+        "original": "English · transgender",
+        "why": "来自 transgender；词形里保留了 젠더（gender）。",
+        "association": "和 젠더 放在一起听，就能认出重复部分。词形拆解只是入口，具体身份含义看用法。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%8A%B8%EB%9E%9C%EC%8A%A4%EC%A0%A0%EB%8D%94&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w43",
+      "k": "성적 지향",
+      "r": "seongjeok jihyang",
+      "zh": "性倾向",
+      "cat": "性别与认同",
+      "ex": "성적 지향은 사람마다 달라요.",
+      "exzh": "每个人的性倾向有所不同。",
+      "tts": "성적 지향",
+      "themes": [
+        "community"
+      ],
+      "note": "与性别认同、性别表达分开理解。",
+      "origin": {
+        "kind": "hanja",
+        "original": "性的 + 志向",
+        "why": "성적 是 性的，지향 对应 志向；整组术语表示性倾向。",
+        "association": "另一个 성적 是 成績（成绩）：拼写相同，汉字与意义不同，部分读音也不同，不能只看罗马字判定。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%84%B1%EC%A0%81%20%EC%A7%80%ED%96%A5&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "성적",
+          "label": "同形异义：性的 / 成績"
+        },
+        {
+          "k": "무성애",
+          "label": "相关性倾向术语"
+        }
+      ]
+    },
+    {
+      "id": "w44",
+      "k": "무성애",
+      "r": "museongae",
+      "zh": "无性恋",
+      "cat": "性别与认同",
+      "ex": "무성애에 대해 더 알고 싶어요.",
+      "exzh": "我想进一步了解无性恋。",
+      "tts": "무성애",
+      "themes": [
+        "community"
+      ],
+      "note": "讨论性吸引的取向或谱系，不等于没有感情，也不自动说明浪漫倾向。",
+      "origin": {
+        "kind": "hanja",
+        "original": "無性愛",
+        "why": "무＝無，성＝性，애＝愛。这是无性恋的术语，不直接由现代中文“无性恋”逐字读来。",
+        "association": "애 愛 也在 연애（戀愛）中；“無性愛”是字形线索，不等于不能爱人。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%AC%B4%EC%84%B1%EC%95%A0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "성별",
+          "label": "共享“性”，概念不同"
+        },
+        {
+          "k": "퀴어",
+          "label": "相关语境，英语来源"
+        }
+      ]
+    },
+    {
+      "id": "w45",
+      "k": "퀴어",
+      "r": "kwieo",
+      "zh": "酷儿 / queer",
+      "cat": "性别与认同",
+      "ex": "퀴어 이야기에 관심이 있어요.",
+      "exzh": "我对酷儿故事感兴趣。",
+      "tts": "퀴어",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "可作身份或文化用语；尊重当事人的自我称呼，不把它自动套到角色身上。",
+      "origin": {
+        "kind": "loan",
+        "original": "English · queer",
+        "why": "来自英语 queer，韩语写作 퀴어，中文常音译“酷儿”。",
+        "association": "中文与韩文是两条音译路线；中文“酷”“儿”的字面意义不是 queer 的词源。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%80%B4%EC%96%B4&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w46",
+      "k": "성소수자",
+      "r": "seongsosuja",
+      "zh": "性与性别少数群体",
+      "cat": "性别与认同",
+      "ex": "성소수자의 권리를 존중해요.",
+      "exzh": "尊重性与性别少数群体的权利。",
+      "tts": "성소수자",
+      "themes": [
+        "community"
+      ],
+      "note": "韩国讨论 LGBT+ 议题时常用的概括词。",
+      "origin": {
+        "kind": "hanja",
+        "original": "性少數者",
+        "why": "성＝性，소수＝少數，자＝者，指性与性别少数群体。",
+        "association": "从 소수 少数到 소수자 少数者；자 是“者”，和 자막 的 字 同音但不同字。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%84%B1%EC%86%8C%EC%88%98%EC%9E%90&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w47",
+      "k": "페미니즘",
+      "r": "peminijeum",
+      "zh": "女性主义 / feminism",
+      "cat": "性别与认同",
+      "ex": "페미니즘에 관심이 있어요.",
+      "exzh": "我对女性主义感兴趣。",
+      "tts": "페미니즘",
+      "themes": [
+        "community"
+      ],
+      "note": "也可说 여성주의；这是议题词汇，不代表节目中每位参与者的立场。",
+      "origin": {
+        "kind": "loan",
+        "original": "English · feminism",
+        "why": "来自英语 feminism，-ism 的部分在韩语里写作 이즘。",
+        "association": "韩语另有 여성주의（女性主義）这个汉字表达；一个概念可以有外来语与汉字词两套说法。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%8E%98%EB%AF%B8%EB%8B%88%EC%A6%98&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w48",
+      "k": "평등",
+      "r": "pyeongdeung",
+      "zh": "平等",
+      "cat": "性别与认同",
+      "ex": "모두의 평등이 중요해요.",
+      "exzh": "所有人的平等都很重要。",
+      "tts": "평등",
+      "themes": [
+        "community"
+      ],
+      "note": "与公平 공정 的侧重点不同；不把它作为女性主义的反义词。",
+      "origin": {
+        "kind": "hanja",
+        "original": "平等",
+        "why": "평＝平，등＝等，和中文平等对应。",
+        "association": "불평등 在前面加“不”；先认识正反一对，就能多记一个词。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%8F%89%EB%93%B1&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "불평등",
+          "label": "加“不”构成反义"
+        },
+        {
+          "k": "공정",
+          "label": "相关概念：公正"
+        }
+      ]
+    },
+    {
+      "id": "w49",
+      "k": "차별",
+      "r": "chabyeol",
+      "zh": "歧视 / 差别对待",
+      "cat": "性别与认同",
+      "ex": "차별에 반대해요.",
+      "exzh": "我反对歧视。",
+      "tts": "차별",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "성차별：性别歧视；차별하다：歧视。",
+      "origin": {
+        "kind": "hanja",
+        "original": "差別",
+        "why": "차＝差，별＝別；在社会议题里常表示歧视、差别对待。",
+        "association": "中文“差别”本身不一定带歧视含义，韩语中应看语境。별 也见于 성별（性別）。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%B0%A8%EB%B3%84&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w50",
+      "k": "편견",
+      "r": "pyeongyeon",
+      "zh": "偏见",
+      "cat": "性别与认同",
+      "ex": "편견 없이 듣고 싶어요.",
+      "exzh": "我想不带偏见地听一听。",
+      "tts": "편견",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "편견 없이：不带偏见；常与 판단하다（判断）搭配。",
+      "origin": {
+        "kind": "hanja",
+        "original": "偏見",
+        "why": "편＝偏，견＝見，与中文“偏见”对应。",
+        "association": "记成“偏着看”的画面，是帮助理解的联想；不是另一个历史词源。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%8E%B8%EA%B2%AC&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w51",
+      "k": "존중",
+      "r": "jonjung",
+      "zh": "尊重",
+      "cat": "性别与认同",
+      "ex": "서로를 존중해요.",
+      "exzh": "彼此尊重。",
+      "tts": "존중",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "존중하다：尊重；서로：彼此。",
+      "origin": {
+        "kind": "hanja",
+        "original": "尊重",
+        "why": "존＝尊，중＝重，和中文尊重对应。",
+        "association": "존중하다＝尊重；하다 可以把不少名词接成动词，类似“做出某行为”。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A1%B4%EC%A4%91&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w52",
+      "k": "계급",
+      "r": "gyegeup",
+      "zh": "阶级",
+      "cat": "阶级与立场",
+      "ex": "계급에 대해 토론해요.",
+      "exzh": "我们讨论阶级。",
+      "tts": "계급",
+      "themes": [
+        "community"
+      ],
+      "note": "常用于阶级关系或等级体系；不与 계층 在所有场合互换。",
+      "origin": {
+        "kind": "hanja",
+        "original": "階級",
+        "why": "계＝階，급＝級，和中文阶级对应。",
+        "association": "계급 / 계층 共享“阶 계”：一个更着重阶级，一个更着重社会分层。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B3%84%EA%B8%89&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "계층",
+          "label": "同一个“階”"
+        }
+      ]
+    },
+    {
+      "id": "w53",
+      "k": "계층",
+      "r": "gyecheung",
+      "zh": "阶层",
+      "cat": "阶级与立场",
+      "ex": "계층 간 격차가 커요.",
+      "exzh": "阶层间的差距很大。",
+      "tts": "계층",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "常说 사회 계층（社会阶层）、소득 계층（收入阶层）。",
+      "origin": {
+        "kind": "hanja",
+        "original": "階層",
+        "why": "계＝階，층＝層，即阶层。",
+        "association": "층 也可用于楼层；“一层一层”的画面可帮助记忆社会层次，但不当作社会理论本身。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B3%84%EC%B8%B5&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "계급",
+          "label": "同一个“階”"
+        }
+      ]
+    },
+    {
+      "id": "w54",
+      "k": "보수",
+      "r": "bosu",
+      "zh": "保守 / 保守派",
+      "cat": "阶级与立场",
+      "ex": "보수와 진보가 토론해요.",
+      "exzh": "保守派与进步派进行讨论。",
+      "tts": "보수",
+      "themes": [
+        "community"
+      ],
+      "note": "보수적：保守的；政治、文化和生活方式上的保守并不必然一致。",
+      "origin": {
+        "kind": "hanja",
+        "original": "保守",
+        "why": "보＝保，수＝守，对应保守立场。",
+        "association": "字面“守住、保全”适合作记忆画面；另有 보수（報酬，报酬）这个同形词，词义靠语境。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%B3%B4%EC%88%98&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "진보",
+          "label": "常见立场对举"
+        }
+      ]
+    },
+    {
+      "id": "w55",
+      "k": "진보",
+      "r": "jinbo",
+      "zh": "进步 / 进步派",
+      "cat": "阶级与立场",
+      "ex": "진보적인 생각도 들어 봐요.",
+      "exzh": "也听听进步取向的想法。",
+      "tts": "진보",
+      "themes": [
+        "community"
+      ],
+      "note": "진보적：进步的；具体政治位置依国家与议题而异。",
+      "origin": {
+        "kind": "hanja",
+        "original": "進步",
+        "why": "진＝進，보＝步，对应进步，在政治里也可指进步派。",
+        "association": "“向前走一步”是记忆联想；具体政治立场不能仅凭字面推出。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A7%84%EB%B3%B4&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "보수",
+          "label": "常见立场对举"
+        }
+      ]
+    },
+    {
+      "id": "w56",
+      "k": "좌파",
+      "r": "jwapa",
+      "zh": "左派",
+      "cat": "阶级与立场",
+      "ex": "좌파와 우파의 차이가 뭐예요?",
+      "exzh": "左派和右派有什么区别？",
+      "tts": "좌파",
+      "themes": [
+        "community"
+      ],
+      "note": "不把 좌파 / 우파 与 진보 / 보수 当成在所有语境中完全同义。",
+      "origin": {
+        "kind": "hanja",
+        "original": "左派",
+        "why": "좌＝左，파＝派，就是左派。",
+        "association": "좌파 / 우파：左派 / 右派；좌석 中的 좌 则是“座”，相同声音不保证同一汉字。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A2%8C%ED%8C%8C&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w57",
+      "k": "우파",
+      "r": "upa",
+      "zh": "右派",
+      "cat": "阶级与立场",
+      "ex": "우파의 주장도 들어 봐요.",
+      "exzh": "也听听右派的主张。",
+      "tts": "우파",
+      "themes": [
+        "community"
+      ],
+      "note": "주장：主张；政治标签本身不能说明一个人的全部看法。",
+      "origin": {
+        "kind": "hanja",
+        "original": "右派",
+        "why": "우＝右，파＝派，与左派成对。",
+        "association": "파 派还能构成不同流派的名称；“右”只是词形线索，不足以推断所有议题的立场。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%9A%B0%ED%8C%8C&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w58",
+      "k": "가치관",
+      "r": "gachigwan",
+      "zh": "价值观",
+      "cat": "阶级与立场",
+      "ex": "가치관이 서로 달라요.",
+      "exzh": "彼此的价值观不同。",
+      "tts": "가치관",
+      "themes": [
+        "community"
+      ],
+      "note": "가치：价值；-관：观念、看法。",
+      "origin": {
+        "kind": "hanja",
+        "original": "價値觀",
+        "why": "가치＝價値，관＝觀，现代中文对应价值观。",
+        "association": "관 观，也在 관객（觀客）里；由“观看”联想到“看世界的方式”可帮助记忆。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B0%80%EC%B9%98%EA%B4%80&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w59",
+      "k": "신념",
+      "r": "sinnyeom",
+      "zh": "信念",
+      "cat": "阶级与立场",
+      "ex": "자신의 신념을 설명해요.",
+      "exzh": "解释自己的信念。",
+      "tts": "신념",
+      "themes": [
+        "community"
+      ],
+      "note": "신：信；념：念（汉字词）。先听整词，与 가치관 对照记忆。",
+      "origin": {
+        "kind": "hanja",
+        "original": "信念",
+        "why": "신＝信，념＝念，和中文信念对应。",
+        "association": "신념（信念）和 신뢰（信賴）共用 신 信，可以作为信任、信念词族来记。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%8B%A0%EB%85%90&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "신뢰",
+          "label": "同一个“信”"
+        }
+      ]
+    },
+    {
+      "id": "w60",
+      "k": "개방성",
+      "r": "gaebangseong",
+      "zh": "开放性",
+      "cat": "阶级与立场",
+      "ex": "개방성도 중요한 주제예요.",
+      "exzh": "开放性也是一个重要议题。",
+      "tts": "개방성",
+      "themes": [
+        "community"
+      ],
+      "note": "개방적：开放的；词义依讨论对象而定。",
+      "origin": {
+        "kind": "hanja",
+        "original": "開放性",
+        "why": "개방＝開放，성＝性，表示开放性。",
+        "association": "这里的 성 是抽象性质后缀；同一个字 性 还可进入性别相关词，含义随词而变。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B0%9C%EB%B0%A9%EC%84%B1&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w61",
+      "k": "전통",
+      "r": "jeontong",
+      "zh": "传统",
+      "cat": "阶级与立场",
+      "ex": "전통에 대해 어떻게 생각해요?",
+      "exzh": "你怎么看待传统？",
+      "tts": "전통",
+      "themes": [
+        "community"
+      ],
+      "note": "전통적：传统的；与保守相关，但不是完全同义词。",
+      "origin": {
+        "kind": "hanja",
+        "original": "傳統",
+        "why": "전＝傳，통＝統，对应传统。",
+        "association": "“传下来”的画面有助记忆；传统与保守相关，但不是相同概念。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A0%84%ED%86%B5&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w62",
+      "k": "불평등",
+      "r": "bulpyeongdeung",
+      "zh": "不平等",
+      "cat": "阶级与立场",
+      "ex": "불평등을 줄이고 싶어요.",
+      "exzh": "我想减少不平等。",
+      "tts": "불평등",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "불-：不；평등：平等。",
+      "origin": {
+        "kind": "hanja",
+        "original": "不平等",
+        "why": "불＝不，평등＝平等。用否定前缀把原词变成反义。",
+        "association": "可以从平等平滑扩展到不平等；有些“不”在韩语词中读 부，不能无条件套 불。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%B6%88%ED%8F%89%EB%93%B1&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "평등",
+          "label": "去掉“不”"
+        }
+      ]
+    },
+    {
+      "id": "w63",
+      "k": "특권",
+      "r": "teukgwon",
+      "zh": "特权",
+      "cat": "阶级与立场",
+      "ex": "특권에 대해 생각해 봐요.",
+      "exzh": "思考一下特权。",
+      "tts": "특권",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "可用于制度性优势或特殊权利的讨论。",
+      "origin": {
+        "kind": "hanja",
+        "original": "特權",
+        "why": "특＝特，권＝權，和中文特权对应。",
+        "association": "권 在 권력（權力）中再次出现：特权 / 权力，是很适合一起学的一组。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%8A%B9%EA%B6%8C&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "권력",
+          "label": "同一个“權”"
+        }
+      ]
+    },
+    {
+      "id": "w64",
+      "k": "재분배",
+      "r": "jaebunbae",
+      "zh": "再分配",
+      "cat": "阶级与立场",
+      "ex": "재분배가 필요할까요?",
+      "exzh": "需要再分配吗？",
+      "tts": "재분배",
+      "themes": [
+        "community"
+      ],
+      "note": "재-：再；분배：分配。",
+      "origin": {
+        "kind": "hanja",
+        "original": "再分配",
+        "why": "재＝再，분＝分，배＝配。韩语保留三个汉字音节。",
+        "association": "分配 분배，加“再 재”变成再分配；别把 재 一律理解成中文“在”。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%9E%AC%EB%B6%84%EB%B0%B0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w65",
+      "k": "복지",
+      "r": "bokji",
+      "zh": "福利 / 社会保障",
+      "cat": "阶级与立场",
+      "ex": "복지를 늘려야 할까요?",
+      "exzh": "应该增加社会福利吗？",
+      "tts": "복지",
+      "themes": [
+        "community"
+      ],
+      "note": "사회 복지：社会福利；教学问题不预设唯一政治答案。",
+      "origin": {
+        "kind": "hanja",
+        "original": "福祉",
+        "why": "복＝福，지＝祉。中文常把相应政策译成福利、社会保障。",
+        "association": "“福祉”中文也有，但韩语 복지 是日常政策词；사회 복지＝社会福利。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%B3%B5%EC%A7%80&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w66",
+      "k": "공동체",
+      "r": "gongdongche",
+      "zh": "共同体 / 社群",
+      "cat": "共同体与讨论",
+      "ex": "공동체의 규칙을 정해요.",
+      "exzh": "制定共同体的规则。",
+      "tts": "공동체",
+      "themes": [
+        "community"
+      ],
+      "note": "공동：共同；규칙：规则。",
+      "origin": {
+        "kind": "hanja",
+        "original": "共同體",
+        "why": "공동＝共同，체＝體，对应共同体。",
+        "association": "체 體 可以联想到一个整体；韩语读音来自自己的汉字音系统，不能按普通话逐字拼。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B3%B5%EB%8F%99%EC%B2%B4&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w67",
+      "k": "토론",
+      "r": "toron",
+      "zh": "讨论 / 辩论",
+      "cat": "共同体与讨论",
+      "ex": "함께 토론해요.",
+      "exzh": "一起讨论吧。",
+      "tts": "토론",
+      "themes": [
+        "community"
+      ],
+      "note": "토론하다：讨论、辩论；토론 프로그램：讨论节目。",
+      "origin": {
+        "kind": "hanja",
+        "original": "討論",
+        "why": "토＝討，론＝論，和中文“讨论”对应。",
+        "association": "看出 討論 后，再把 토론하다 作为“讨论”动词记住。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%86%A0%EB%A1%A0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w68",
+      "k": "투표",
+      "r": "tupyo",
+      "zh": "投票",
+      "cat": "共同体与讨论",
+      "ex": "투표로 대표를 뽑아요.",
+      "exzh": "通过投票选出代表。",
+      "tts": "투표",
+      "themes": [
+        "community"
+      ],
+      "note": "투표하다：投票；대표：代表。",
+      "origin": {
+        "kind": "hanja",
+        "original": "投票",
+        "why": "투＝投，표＝票，与中文投票对应。",
+        "association": "표 票既是票券，也进入投票；同一个 표，是“票”在不同场景中的用法。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%88%AC%ED%91%9C&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w69",
+      "k": "권력",
+      "r": "gwollyeok",
+      "zh": "权力",
+      "cat": "共同体与讨论",
+      "ex": "권력은 누구에게 있어요?",
+      "exzh": "权力掌握在谁手里？",
+      "tts": "권력",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "권력 读音有流音化，听起来接近 궐력。",
+      "origin": {
+        "kind": "hanja",
+        "original": "權力",
+        "why": "권＝權，력＝力。实际发音发生流音化，接近 [궐력]。",
+        "association": "特权 특권 / 权力 권력 共享 權；汉字拆解和整词读音要一起学。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B6%8C%EB%A0%A5&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w70",
+      "k": "연대",
+      "r": "yeondae",
+      "zh": "团结 / 声援",
+      "cat": "共同体与讨论",
+      "ex": "서로 연대할 수 있어요.",
+      "exzh": "彼此可以团结起来。",
+      "tts": "연대",
+      "themes": [
+        "community",
+        "rivalry"
+      ],
+      "note": "社会议题中常指 solidarity；其他语境还可表示年代。",
+      "origin": {
+        "kind": "hanja",
+        "original": "連帶",
+        "why": "연＝連，대＝帶。社会议题里常指联合、声援、团结。",
+        "association": "中文“连带责任”保留同一组汉字；韩语社会议题里更常听到 solidarity 的含义。연대（年代）是另一词。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%97%B0%EB%8C%80&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w71",
+      "k": "합의",
+      "r": "habui",
+      "zh": "共识 / 达成一致",
+      "cat": "共同体与讨论",
+      "ex": "합의가 필요해요.",
+      "exzh": "需要达成一致。",
+      "tts": "합의",
+      "themes": [
+        "community"
+      ],
+      "note": "합의하다：达成一致；不等于每个人原先就持相同观点。",
+      "origin": {
+        "kind": "hanja",
+        "original": "合意",
+        "why": "합＝合，의＝意，表示达成一致、共识。",
+        "association": "中文“合意”常是称心如意；韩语 합의 更常说双方同意。和 선의 共享“意 의”。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%ED%95%A9%EC%9D%98&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w72",
+      "k": "선의",
+      "r": "seonui",
+      "zh": "善意",
+      "cat": "校园与关系",
+      "ex": "그 말은 선의였을까요?",
+      "exzh": "那句话是出于善意吗？",
+      "tts": "선의",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "与 의（的）组合就得到标题里的 선의의。",
+      "origin": {
+        "kind": "hanja",
+        "original": "善意",
+        "why": "선＝善，의＝意，和中文善意对应。",
+        "association": "선의 善意 / 합의 合意，都能抓住 意 의；标题里再加助词 의 就成“善意的”。",
+        "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62610",
+        "sourceLabel": "国立国语院 · 词条"
+      },
+      "connections": [
+        {
+          "k": "선의의 경쟁",
+          "label": "在作品名里遇到"
+        },
+        {
+          "k": "합의",
+          "label": "同一个“意”"
+        }
+      ]
+    },
+    {
+      "id": "w73",
+      "k": "경쟁",
+      "r": "gyeongjaeng",
+      "zh": "竞争",
+      "cat": "校园与关系",
+      "ex": "경쟁이 너무 치열해요.",
+      "exzh": "竞争太激烈了。",
+      "tts": "경쟁",
+      "themes": [
+        "rivalry",
+        "community"
+      ],
+      "note": "경쟁하다：竞争；경쟁자：竞争者。",
+      "origin": {
+        "kind": "hanja",
+        "original": "競爭",
+        "why": "경＝競，쟁＝爭，和中文竞争对应。",
+        "association": "把中文倒过来念并不能得到韩语；真正有用的是认出两者同用 競爭 这组构词。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B2%BD%EC%9F%81&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w74",
+      "k": "입시",
+      "r": "ipsi",
+      "zh": "升学考试 / 招生考试",
+      "cat": "校园与关系",
+      "ex": "입시 때문에 스트레스를 받아요.",
+      "exzh": "因为升学考试而感到压力。",
+      "tts": "입시",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "입학시험 的缩略；常说 입시 경쟁（升学竞争）。",
+      "origin": {
+        "kind": "hanja",
+        "original": "入試",
+        "why": "입＝入，시＝試，是 입학시험（入學試驗，入学考试）的缩略表达。",
+        "association": "입구 的 입 是 入；입시 的 입 也是 入。同一汉字能穿过出行与校园两个主题。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%9E%85%EC%8B%9C&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w75",
+      "k": "성적",
+      "r": "seongjeok",
+      "zh": "成绩",
+      "cat": "校园与关系",
+      "ex": "성적이 전부는 아니에요.",
+      "exzh": "成绩并不是一切。",
+      "tts": "성적",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "此处作名词是成绩；성적 지향 里的 성적 是“性的”，要看搭配。",
+      "origin": {
+        "kind": "hanja",
+        "original": "成績",
+        "why": "这里的 성＝成，적＝績，意思是成绩。",
+        "association": "성적 지향 里的 성적 对应 性的，不是 成績；这是很适合用汉字辨别的同形词。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%84%B1%EC%A0%81&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "성적 지향",
+          "label": "同形异义：成績 / 性的"
+        }
+      ]
+    },
+    {
+      "id": "w76",
+      "k": "전학생",
+      "r": "jeonhaksaeng",
+      "zh": "转学生",
+      "cat": "校园与关系",
+      "ex": "새 전학생이 왔어요.",
+      "exzh": "来了一个新转学生。",
+      "tts": "전학생",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "전학：转学；학생：学生。",
+      "origin": {
+        "kind": "hanja",
+        "original": "轉學生",
+        "why": "전학＝轉學，생＝生，合起来是转学生。",
+        "association": "학생 學生 / 전학 轉學 / 전학생 轉學生，把“学”与“转”像积木一样组合。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%A0%84%ED%95%99%EC%83%9D&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w77",
+      "k": "우정",
+      "r": "ujeong",
+      "zh": "友情",
+      "cat": "校园与关系",
+      "ex": "우정이 중요해요.",
+      "exzh": "友情很重要。",
+      "tts": "우정",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "不把所有亲密关系都直接判定为友情或爱情。",
+      "origin": {
+        "kind": "hanja",
+        "original": "友情",
+        "why": "우＝友，정＝情，和中文友情对应。",
+        "association": "친구（親舊）是朋友，우정（友情）是关系里的情感：意义相关但不用同一个词根。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%9A%B0%EC%A0%95&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w78",
+      "k": "신뢰",
+      "r": "silloe",
+      "zh": "信任",
+      "cat": "校园与关系",
+      "ex": "신뢰를 쌓고 싶어요.",
+      "exzh": "我想建立信任。",
+      "tts": "신뢰",
+      "themes": [
+        "rivalry",
+        "community"
+      ],
+      "note": "신뢰 读音接近 실뢰；쌓다：积累。",
+      "origin": {
+        "kind": "hanja",
+        "original": "信賴",
+        "why": "신＝信，뢰＝賴，对应中文信赖；实际读音接近 [실뢰]。",
+        "association": "和 신념 信念连接；신뢰를 쌓다＝积累、建立信任，是一个常用搭配。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EC%8B%A0%EB%A2%B0&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": [
+        {
+          "k": "신념",
+          "label": "同一个“信”"
+        }
+      ]
+    },
+    {
+      "id": "w79",
+      "k": "질투",
+      "r": "jiltu",
+      "zh": "嫉妒",
+      "cat": "校园与关系",
+      "ex": "질투하는 마음도 이해해요.",
+      "exzh": "也能理解嫉妒的心情。",
+      "tts": "질투",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "질투하다：嫉妒；描述情绪不等于替角色下定论。",
+      "origin": {
+        "kind": "hanja",
+        "original": "嫉妬 / 嫉妒",
+        "why": "질＝嫉，투＝妬或妒，意思是嫉妒。",
+        "association": "别因声音不像普通话就以为是无关词；相同汉字可以在两种语言里变化很大。",
+        "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=78438",
+        "sourceLabel": "国立国语院 · 词条"
+      },
+      "connections": []
+    },
+    {
+      "id": "w80",
+      "k": "욕망",
+      "r": "yongmang",
+      "zh": "欲望 / 渴望",
+      "cat": "校园与关系",
+      "ex": "인물마다 욕망이 달라요.",
+      "exzh": "每个人物的渴望不同。",
+      "tts": "욕망",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "욕망 读音有鼻音化；不只表示性欲，也可指成功、地位等渴望。",
+      "origin": {
+        "kind": "hanja",
+        "original": "欲望 / 慾望",
+        "why": "욕＝欲或慾，망＝望，实际读音有鼻音化，接近 [용망]。",
+        "association": "和中文一样可以是对成功、地位等的渴望；不只用于性欲。",
+        "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=69021",
+        "sourceLabel": "国立国语院 · 词条"
+      },
+      "connections": []
+    },
+    {
+      "id": "w81",
+      "k": "비밀",
+      "r": "bimil",
+      "zh": "秘密",
+      "cat": "校园与关系",
+      "ex": "비밀을 알고 싶어요.",
+      "exzh": "我想知道秘密。",
+      "tts": "비밀",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "비밀을 지키다：保守秘密。",
+      "origin": {
+        "kind": "hanja",
+        "original": "祕密",
+        "why": "비＝祕，밀＝密，就是秘密；中文更常用“秘密”字形。",
+        "association": "“密 밀”也见于 친밀（親密）；认字形时要容许祕 / 秘这样的异体差异。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EB%B9%84%EB%B0%80&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w82",
+      "k": "공정",
+      "r": "gongjeong",
+      "zh": "公平 / 公正",
+      "cat": "校园与关系",
+      "ex": "이 경쟁은 공정한가요?",
+      "exzh": "这场竞争公平吗？",
+      "tts": "공정",
+      "themes": [
+        "rivalry",
+        "community"
+      ],
+      "note": "공정하다：公平、公正；可与 평등、불평등 对照。",
+      "origin": {
+        "kind": "hanja",
+        "original": "公正",
+        "why": "공＝公，정＝正，对应公平、公正。",
+        "association": "평등 是 平等，공정 是 公正；词义相关，但不把两者当成完全同义。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B3%B5%EC%A0%95&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w83",
+      "k": "관계",
+      "r": "gwangye",
+      "zh": "关系",
+      "cat": "校园与关系",
+      "ex": "두 사람의 관계가 궁금해요.",
+      "exzh": "我很好奇两个人的关系。",
+      "tts": "관계",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "관계 可指人际关系或事物之间的关联，不预设恋爱关系。",
+      "origin": {
+        "kind": "hanja",
+        "original": "關係",
+        "why": "관＝關，계＝係，和中文关系对应。",
+        "association": "관계 的 관 是 關，관객 的 관 是 觀；读音相同，汉字不同，也要分开理解。",
+        "source": "https://krdict.korean.go.kr/eng/dicMarinerSearch/search?mainSearchWord=%EA%B4%80%EA%B3%84&nation=eng",
+        "sourceLabel": "去官方词典查词"
+      },
+      "connections": []
+    },
+    {
+      "id": "w84",
+      "k": "유제이",
+      "r": "Yu Je-i",
+      "zh": "柳在伊（角色）",
+      "cat": "作品名",
+      "ex": "유제이는 어떤 인물이에요?",
+      "exzh": "柳在伊是怎样的人物？",
+      "tts": "유제이",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "《善意的竞争》角色。中文译名可能因字幕版本而异，以韩文名辨认。",
+      "origin": {
+        "kind": "name",
+        "original": "Yu Je-i · 角色名",
+        "why": "这是人物的韩文姓名；中文字幕译名可能不同，不能据音译反推唯一汉字姓名。",
+        "association": "유 / 제 / 이 三个音节，其中 제이 也与英语字母 J 的韩文写法相同，这是认字联想，不证明命名来源。"
+      },
+      "connections": []
+    },
+    {
+      "id": "w85",
+      "k": "우슬기",
+      "r": "U Seul-gi",
+      "zh": "禹瑟琪（角色）",
+      "cat": "作品名",
+      "ex": "우슬기는 전학생이에요.",
+      "exzh": "禹瑟琪是转学生。",
+      "tts": "우슬기",
+      "themes": [
+        "rivalry"
+      ],
+      "note": "《善意的竞争》角色。中文译名可能因字幕版本而异，以韩文名辨认。",
+      "origin": {
+        "kind": "name",
+        "original": "U Seul-gi · 角色名",
+        "why": "这是人物名；슬기 本身也是韩语固有词，表示智慧、才智。",
+        "association": "知道 슬기 的词义可以帮助记名字，但不能据此断言编剧的命名意图。"
+      },
+      "connections": []
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p0",
+      "k": "안녕하세요.",
+      "r": "annyeonghaseyo",
+      "zh": "你好。",
+      "cat": "日常交流",
+      "note": "안녕：安宁；하세요：礼貌表达。先把整句作为招呼记住。",
+      "tts": "안녕하세요."
+    },
+    {
+      "id": "p1",
+      "k": "만나서 반가워요.",
+      "r": "mannaseo bangawoyo",
+      "zh": "很高兴见到你。",
+      "cat": "日常交流",
+      "note": "만나서：因为见到；반가워요：很高兴。",
+      "tts": "만나서 반가워요."
+    },
+    {
+      "id": "p2",
+      "k": "천천히 말해 주세요.",
+      "r": "cheoncheonhi malhae juseyo",
+      "zh": "请说慢一点。",
+      "cat": "日常交流",
+      "note": "천천히：慢慢地；말해 주세요：请说。",
+      "tts": "천천히 말해 주세요."
+    },
+    {
+      "id": "p3",
+      "k": "다시 말해 주세요.",
+      "r": "dasi malhae juseyo",
+      "zh": "请再说一遍。",
+      "cat": "日常交流",
+      "note": "다시：再一次；-아/어 주세요：请帮我做……。",
+      "tts": "다시 말해 주세요."
+    },
+    {
+      "id": "p4",
+      "k": "잘 모르겠어요.",
+      "r": "jal moreugesseoyo",
+      "zh": "我不太明白。",
+      "cat": "日常交流",
+      "note": "잘：好好地；모르겠어요：不明白、不确定。",
+      "tts": "잘 모르겠어요."
+    },
+    {
+      "id": "p5",
+      "k": "한국어를 배우고 있어요.",
+      "r": "hangugeoreul baeugo isseoyo",
+      "zh": "我正在学韩语。",
+      "cat": "日常交流",
+      "note": "한국어를：韩语（宾语）；배우고 있어요：正在学。",
+      "tts": "한국어를 배우고 있어요."
+    },
+    {
+      "id": "p6",
+      "k": "이게 무슨 뜻이에요?",
+      "r": "ige museun tteusieyo",
+      "zh": "这个是什么意思？",
+      "cat": "日常交流",
+      "note": "이게：这个（이것이 的缩略）；무슨 뜻：什么意思。",
+      "tts": "이게 무슨 뜻이에요?"
+    },
+    {
+      "id": "p7",
+      "k": "사진을 찍어도 돼요?",
+      "r": "sajineul jjigeodo dwaeyo",
+      "zh": "可以拍照吗？",
+      "cat": "日常交流",
+      "note": "사진：照片；-아/어도 돼요?：可以……吗？",
+      "tts": "사진을 찍어도 돼요?"
+    },
+    {
+      "id": "p8",
+      "k": "뮤지컬을 좋아해요.",
+      "r": "myujikeoreul joahaeyo",
+      "zh": "我喜欢音乐剧。",
+      "cat": "看音乐剧",
+      "note": "뮤지컬을：音乐剧（宾语）；좋아해요：喜欢。",
+      "tts": "뮤지컬을 좋아해요."
+    },
+    {
+      "id": "p9",
+      "k": "조승우 배우를 좋아해요.",
+      "r": "Jo Seung-u baeureul joahaeyo",
+      "zh": "我喜欢曹承佑演员。",
+      "cat": "看音乐剧",
+      "note": "조승우：曹承佑；배우：演员；-를 좋아해요：喜欢……。",
+      "tts": "조승우 배우를 좋아해요."
+    },
+    {
+      "id": "p11",
+      "k": "오늘 공연은 몇 시에 시작해요?",
+      "r": "oneul gongyeoneun myeot sie sijakhaeyo",
+      "zh": "今天的演出几点开始？",
+      "cat": "看音乐剧",
+      "note": "오늘：今天；공연은：演出（主题）；몇 시에：在几点；시작해요：开始。",
+      "tts": "오늘 공연은 몇 시에 시작해요?"
+    },
+    {
+      "id": "p12",
+      "k": "자막이 있어요?",
+      "r": "jamagi isseoyo",
+      "zh": "有字幕吗？",
+      "cat": "看音乐剧",
+      "note": "자막이：字幕（主语）；있어요?：有吗？",
+      "tts": "자막이 있어요?"
+    },
+    {
+      "id": "p13",
+      "k": "제 좌석은 어디예요?",
+      "r": "je jwaseogeun eodiyeyo",
+      "zh": "我的座位在哪里？",
+      "cat": "看音乐剧",
+      "note": "제：我的（谦称）；좌석은：座位（主题）；어디예요?：在哪里？",
+      "tts": "제 좌석은 어디예요?"
+    },
+    {
+      "id": "p14",
+      "k": "노래가 정말 좋아요.",
+      "r": "noraega jeongmal joayo",
+      "zh": "歌真的很好听。",
+      "cat": "表达感受",
+      "note": "노래가：歌（主语）；정말：真的；좋아요：很好。",
+      "tts": "노래가 정말 좋아요."
+    },
+    {
+      "id": "p15",
+      "k": "정말 감동적이었어요.",
+      "r": "jeongmal gamdongjeogieosseoyo",
+      "zh": "真的很感人。",
+      "cat": "表达感受",
+      "note": "감동적：令人感动的；-이었어요：过去时的礼貌表达。",
+      "tts": "정말 감동적이었어요."
+    },
+    {
+      "id": "p16",
+      "k": "다시 보고 싶어요.",
+      "r": "dasi bogo sipeoyo",
+      "zh": "我想再看一次。",
+      "cat": "表达感受",
+      "note": "다시：再一次；보고 싶어요：想看。",
+      "tts": "다시 보고 싶어요."
+    },
+    {
+      "id": "p17",
+      "k": "이 장면이 기억에 남아요.",
+      "r": "i jangmyeoni gieoge namayo",
+      "zh": "这个场景让我印象深刻。",
+      "cat": "表达感受",
+      "note": "이 장면：这个场景；기억에 남아요：留在记忆里。",
+      "tts": "이 장면이 기억에 남아요."
+    },
+    {
+      "id": "p18",
+      "k": "화장실이 어디예요?",
+      "r": "hwajangsiri eodiyeyo",
+      "zh": "洗手间在哪里？",
+      "cat": "出行点餐",
+      "note": "화장실이：洗手间（主语）；어디예요?：在哪里？",
+      "tts": "화장실이 어디예요?"
+    },
+    {
+      "id": "p19",
+      "k": "이거 하나 주세요.",
+      "r": "igeo hana juseyo",
+      "zh": "请给我一个这个。",
+      "cat": "出行点餐",
+      "note": "이거：这个；하나：一个；주세요：请给我。",
+      "tts": "이거 하나 주세요."
+    },
+    {
+      "id": "p20",
+      "k": "카드로 결제할 수 있어요?",
+      "r": "kadeuro gyeoljehal su isseoyo",
+      "zh": "可以刷卡付款吗？",
+      "cat": "出行点餐",
+      "note": "카드로：用卡；결제하다：付款；-ㄹ 수 있어요?：能……吗？",
+      "tts": "카드로 결제할 수 있어요?"
+    },
+    {
+      "id": "p21",
+      "k": "여기 앉아도 돼요?",
+      "r": "yeogi anjado dwaeyo",
+      "zh": "我可以坐这里吗？",
+      "cat": "出行点餐",
+      "note": "여기：这里；앉다：坐；-아도 돼요?：可以……吗？",
+      "tts": "여기 앉아도 돼요?"
+    },
+    {
+      "id": "p22",
+      "k": "얼마예요?",
+      "r": "eolmayeyo",
+      "zh": "多少钱？",
+      "cat": "出行点餐",
+      "note": "얼마：多少、多少钱；-예요：礼貌句尾。",
+      "tts": "얼마예요?"
+    },
+    {
+      "id": "p23",
+      "k": "감사합니다. 좋은 하루 보내세요.",
+      "r": "gamsahamnida. joeun haru bonaeseyo",
+      "zh": "谢谢，祝你今天愉快。",
+      "cat": "日常交流",
+      "note": "좋은 하루：美好的一天；보내세요：请度过……。",
+      "tts": "감사합니다. 좋은 하루 보내세요."
+    },
+    {
+      "id": "p24",
+      "k": "저는 논바이너리예요.",
+      "r": "jeoneun nonbaineoriyeyo",
+      "zh": "我是非二元性别者。",
+      "cat": "性别与认同",
+      "note": "저는：我（主题）；논바이너리：非二元性别；-예요：礼貌句尾。自我介绍句型，可按自己的认同选用。",
+      "tts": "저는 논바이너리예요.",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p25",
+      "k": "성별과 성적 지향은 달라요.",
+      "r": "seongbyeolgwa seongjeok jihyangeun dallayo",
+      "zh": "性别和性倾向是不同的。",
+      "cat": "性别与认同",
+      "note": "성별：性别；-과：和；성적 지향：性倾向；달라요：不同。",
+      "tts": "성별과 성적 지향은 달라요.",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p26",
+      "k": "성 정체성을 존중해 주세요.",
+      "r": "seong jeongcheseongeul jonjunghae juseyo",
+      "zh": "请尊重性别认同。",
+      "cat": "性别与认同",
+      "note": "성 정체성을：性别认同（宾语）；존중해 주세요：请尊重。",
+      "tts": "성 정체성을 존중해 주세요.",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p27",
+      "k": "저는 페미니즘에 관심이 있어요.",
+      "r": "jeoneun peminijeume gwansimi isseoyo",
+      "zh": "我对女性主义感兴趣。",
+      "cat": "性别与认同",
+      "note": "-에 관심이 있어요：对……感兴趣。也可把主题换成 다른 주제（其他议题）。",
+      "tts": "저는 페미니즘에 관심이 있어요.",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p28",
+      "k": "보수와 진보는 어떻게 달라요?",
+      "r": "bosuwa jinboneun eotteoke dallayo",
+      "zh": "保守和进步有什么不同？",
+      "cat": "思想验证区域",
+      "note": "보수：保守；진보：进步；어떻게 달라요?：怎样不同？概念需结合具体议题理解。",
+      "tts": "보수와 진보는 어떻게 달라요?",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p29",
+      "k": "계급에 대해 어떻게 생각해요?",
+      "r": "gyegeube daehae eotteoke saenggakhaeyo",
+      "zh": "你怎么看待阶级？",
+      "cat": "思想验证区域",
+      "note": "계급：阶级；-에 대해：关于；어떻게 생각해요?：你怎么看？",
+      "tts": "계급에 대해 어떻게 생각해요?",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p30",
+      "k": "생각이 달라도 함께 살 수 있어요.",
+      "r": "saenggagi dallado hamkke sal su isseoyo",
+      "zh": "即使想法不同，也可以共同生活。",
+      "cat": "思想验证区域",
+      "note": "생각：想法；달라도：即使不同；함께：一起；-ㄹ 수 있어요：可以……。",
+      "tts": "생각이 달라도 함께 살 수 있어요.",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p31",
+      "k": "누구에게 투표할 거예요?",
+      "r": "nuguege tupyohal geoyeyo",
+      "zh": "你准备投票给谁？",
+      "cat": "思想验证区域",
+      "note": "누구에게：给谁；투표하다：投票；-ㄹ 거예요：将要、打算。",
+      "tts": "누구에게 투표할 거예요?",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p32",
+      "k": "상금을 어떻게 나눌까요?",
+      "r": "sanggeumeul eotteoke nanulkkayo",
+      "zh": "奖金怎么分配呢？",
+      "cat": "思想验证区域",
+      "note": "상금：奖金；나누다：分配、分享；-ㄹ까요?：征求意见。",
+      "tts": "상금을 어떻게 나눌까요?",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p33",
+      "k": "그 의견에는 동의하지 않아요.",
+      "r": "geu uigyeoneneun donguihaji anayo",
+      "zh": "我不同意那个观点。",
+      "cat": "思想验证区域",
+      "note": "그 의견에는：对于那个观点；동의하다：同意；-지 않아요：不……。",
+      "tts": "그 의견에는 동의하지 않아요.",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p34",
+      "k": "왜 그렇게 생각해요?",
+      "r": "wae geureoke saenggakhaeyo",
+      "zh": "你为什么那样想？",
+      "cat": "思想验证区域",
+      "note": "왜：为什么；그렇게：那样；생각해요：想、认为。语气会影响听起来是好奇还是质问。",
+      "tts": "왜 그렇게 생각해요?",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p35",
+      "k": "서로의 의견을 들어 봐요.",
+      "r": "seoroui uigyeoneul deureo bwayo",
+      "zh": "听听彼此的意见吧。",
+      "cat": "思想验证区域",
+      "note": "서로의：彼此的；의견：意见；들어 봐요：试着听一听。",
+      "tts": "서로의 의견을 들어 봐요.",
+      "themes": [
+        "community"
+      ]
+    },
+    {
+      "id": "p36",
+      "k": "선의의 경쟁이 가능할까요?",
+      "r": "seonuiui gyeongjaengi ganeunghalkkayo",
+      "zh": "善意的竞争可能存在吗？",
+      "cat": "善意的竞争",
+      "note": "선의의：善意的；경쟁：竞争；가능할까요?：可能吗？借标题练习提问，不是原台词。",
+      "tts": "선의의 경쟁이 가능할까요?",
+      "themes": [
+        "rivalry"
+      ]
+    },
+    {
+      "id": "p37",
+      "k": "성적이 사람의 가치를 정하나요?",
+      "r": "seongjeogi saramui gachireul jeonghanayo",
+      "zh": "成绩能决定一个人的价值吗？",
+      "cat": "善意的竞争",
+      "note": "성적：成绩；사람의 가치：人的价值；정하나요?：决定吗？",
+      "tts": "성적이 사람의 가치를 정하나요?",
+      "themes": [
+        "rivalry"
+      ]
+    },
+    {
+      "id": "p38",
+      "k": "출발선이 모두 같지는 않아요.",
+      "r": "chulbalseoni modu gatjineun anayo",
+      "zh": "并不是所有人的起跑线都相同。",
+      "cat": "善意的竞争",
+      "note": "출발선：起跑线；모두：全部；같지는 않아요：并不都一样。也可用于讨论阶层差距。",
+      "tts": "출발선이 모두 같지는 않아요.",
+      "themes": [
+        "rivalry",
+        "community"
+      ]
+    },
+    {
+      "id": "p39",
+      "k": "우정과 경쟁 사이에서 고민해요.",
+      "r": "ujeonggwa gyeongjaeng saieseo gominhaeyo",
+      "zh": "在友情与竞争之间纠结。",
+      "cat": "善意的竞争",
+      "note": "우정：友情；경쟁：竞争；사이에서：在……之间；고민해요：烦恼、思量。",
+      "tts": "우정과 경쟁 사이에서 고민해요.",
+      "themes": [
+        "rivalry"
+      ]
+    },
+    {
+      "id": "p40",
+      "k": "두 사람의 관계가 궁금해요.",
+      "r": "du saramui gwangyega gunggeumhaeyo",
+      "zh": "我很好奇两个人的关系。",
+      "cat": "善意的竞争",
+      "note": "두 사람：两个人；관계：关系；궁금해요：好奇。可用来谈人物关系，不预设关系类型。",
+      "tts": "두 사람의 관계가 궁금해요.",
+      "themes": [
+        "rivalry"
+      ]
+    },
+    {
+      "id": "p41",
+      "k": "저 사람을 믿어도 될까요?",
+      "r": "jeo sarameul mideodo doelkkayo",
+      "zh": "可以相信那个人吗？",
+      "cat": "善意的竞争",
+      "note": "저 사람을：那个人（宾语）；믿다：相信；-어도 될까요?：可以……吗？",
+      "tts": "저 사람을 믿어도 될까요?",
+      "themes": [
+        "rivalry"
+      ]
+    },
+    {
+      "id": "p42",
+      "k": "이 장면은 어떻게 해석해요?",
+      "r": "i jangmyeoneun eotteoke haeseokhaeyo",
+      "zh": "这个场景该怎么解读？",
+      "cat": "善意的竞争",
+      "note": "이 장면：这个场景；어떻게：如何；해석하다：解读。适用于看剧后的交流。",
+      "tts": "이 장면은 어떻게 해석해요?",
+      "themes": [
+        "rivalry"
+      ]
+    },
+    {
+      "id": "p43",
+      "k": "이건 우정일까요, 사랑일까요?",
+      "r": "igeon ujeongilkkayo, sarangilkkayo",
+      "zh": "这是友情，还是爱情呢？",
+      "cat": "善意的竞争",
+      "note": "이건：这个（主题）；우정：友情；사랑：爱；-일까요?：会是……吗？这是开放讨论句，不是对人物身份的判定。",
+      "tts": "이건 우정일까요, 사랑일까요?",
+      "themes": [
+        "rivalry"
+      ]
+    }
+  ]
+}
